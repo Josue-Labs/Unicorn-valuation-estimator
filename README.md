@@ -231,7 +231,7 @@ Documentación interactiva Swagger: [http://34.235.130.33:8004/docs](http://34.2
 
 ## Equipo
 
-Proyecto académico desarrollado bajo metodología **SDD (Spec-Driven Development)** como parte del Bootcamp de IA — Factoría F5, Madrid 2026.
+Proyecto desarrollado bajo metodología **SDD (Spec-Driven Development)**.
 
 | Integrante | Área principal |
 |------------|----------------|
