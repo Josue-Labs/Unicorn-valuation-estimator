@@ -1,7 +1,7 @@
 # Rúbrica de Evaluación Académica — Unicorn Valuation Estimator
 
 **Proyecto:** proyecto4-grupo4 — El Oráculo de Capital Riesgo  
-**Equipo:** Grupo 4 — Bootcamp IA, Factoría F5 (Madrid, 2026)  
+**Equipo:** Grupo 4 (Madrid, 2026)  
 **Fecha de cierre:** 2026-06-28  
 **Demo en producción:** [http://34.235.130.33:3005/](http://34.235.130.33:3005/)  
 **Documentación técnica de referencia:** `.specify/2_spec.md`, `backend/docs/architecture_decision_target.md` (ADR-001)
